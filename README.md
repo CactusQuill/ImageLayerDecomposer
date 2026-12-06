@@ -1,4 +1,6 @@
-# ColorSep: Textile Color Separation Tool
+# ColorSep — Image Layer Decomposer
+
+![Python](https://img.shields.io/badge/Python-3.9+-blue) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B) ![OpenCV](https://img.shields.io/badge/OpenCV-image%20processing-green) ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 ColorSep is an advanced color separation tool specifically designed for textile printing applications. It extracts different color layers from an image, allowing printers to create separate screens for each color in the printing process.
 
